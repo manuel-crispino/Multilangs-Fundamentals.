@@ -1,4 +1,4 @@
-# Practice Makes the Master 🚀
+# Practice Makes the Master 
 
 ## Intro to This Project
 In German, there is a saying: *"Übung macht den Meister"*, which translates into English as **"Practice makes the master."** 
@@ -9,8 +9,9 @@ I really enjoyed learning this way, so I wanted to keep applying the same method
 
 ## How It's Structured
 While I am learning both languages, each folder in this repository contains the **same project implemented in two different languages**:
-* ☕ **Java**
-* 🐍 **Python**
+*  **Java**
+*  **Python**
+*  **C**
 
 Comparing both versions side by side helps me understand how the same logic translates across different syntax and paradigms.
 
