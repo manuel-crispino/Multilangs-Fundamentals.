@@ -7,6 +7,7 @@ build/
 __pychache__
 *.pyc
 *.o
+*.pdf
 
 # File di sistema macOS
 .DS_Store
