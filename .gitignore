@@ -1,10 +1,12 @@
-# Cartelle di build e file compilati Java
+# Cartelle di build e file compilati 
 out/
+build/
 *.class
 *.jar
 *.swp
 __pychache__
 *.pyc
+*.o
 
 # File di sistema macOS
 .DS_Store
